@@ -1,0 +1,35 @@
+# Arquivos compilados
+*.class
+target/
+bin/
+
+# Arquivos do Maven
+.mvn/
+mvn.cmd
+mvnw
+mvnw.cmd
+
+# Banco de dados SQLite
+*.db
+*.db-journal
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+.factorypath
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*~
+*.swp
+*.tmp
